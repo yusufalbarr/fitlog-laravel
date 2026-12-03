@@ -1,0 +1,73 @@
+<?php
+
+/*
+ * Terjemahan parsial. Kunci yang tidak ada di sini otomatis memakai bahasa
+ * cadangan (en) sehingga validasi tetap berjalan untuk aturan apa pun.
+ */
+return [
+    'after_or_equal' => ':attribute harus berupa tanggal setelah atau sama dengan :date.',
+    'array' => ':attribute harus berupa array.',
+    'before_or_equal' => ':attribute harus berupa tanggal sebelum atau sama dengan :date.',
+    'boolean' => ':attribute harus bernilai benar atau salah.',
+    'confirmed' => 'Konfirmasi :attribute tidak cocok.',
+    'current_password' => 'Password saat ini salah.',
+    'date' => ':attribute bukan tanggal yang valid.',
+    'email' => ':attribute harus berupa alamat email yang valid.',
+    'exists' => ':attribute yang dipilih tidak valid.',
+    'image' => ':attribute harus berupa gambar.',
+    'in' => ':attribute yang dipilih tidak valid.',
+    'integer' => ':attribute harus berupa bilangan bulat.',
+    'lowercase' => ':attribute harus berupa huruf kecil.',
+    'mimes' => ':attribute harus berupa berkas bertipe: :values.',
+    'numeric' => ':attribute harus berupa angka.',
+    'required' => ':attribute wajib diisi.',
+    'string' => ':attribute harus berupa teks.',
+    'unique' => ':attribute sudah digunakan.',
+    'uploaded' => ':attribute gagal diunggah.',
+
+    'max' => [
+        'array' => ':attribute tidak boleh lebih dari :max item.',
+        'file' => ':attribute tidak boleh lebih dari :max kilobita.',
+        'numeric' => ':attribute tidak boleh lebih dari :max.',
+        'string' => ':attribute tidak boleh lebih dari :max karakter.',
+    ],
+    'min' => [
+        'array' => ':attribute minimal harus memiliki :min item.',
+        'file' => ':attribute minimal :min kilobita.',
+        'numeric' => ':attribute minimal :min.',
+        'string' => ':attribute minimal :min karakter.',
+    ],
+
+    'attributes' => [
+        'name' => 'nama',
+        'email' => 'email',
+        'password' => 'password',
+        'current_password' => 'password saat ini',
+        'description' => 'deskripsi',
+        'items' => 'daftar gerakan',
+        'items.*.exercise_id' => 'gerakan',
+        'items.*.day_label' => 'label hari',
+        'items.*.target_sets' => 'target set',
+        'items.*.target_reps' => 'target repetisi',
+        'session_date' => 'tanggal sesi',
+        'workout_plan_id' => 'program',
+        'duration_minutes' => 'durasi',
+        'notes' => 'catatan',
+        'exercise_id' => 'gerakan',
+        'reps' => 'repetisi',
+        'weight_kg' => 'berat',
+        'recorded_at' => 'tanggal',
+        'body_fat_percent' => 'persentase lemak',
+        'waist_cm' => 'lingkar pinggang',
+        'photo' => 'foto',
+        'logged_at' => 'tanggal',
+        'food_name' => 'nama makanan',
+        'serving_amount' => 'porsi',
+        'calories' => 'kalori',
+        'protein_g' => 'protein',
+        'carbs_g' => 'karbohidrat',
+        'fat_g' => 'lemak',
+        'from' => 'tanggal awal',
+        'to' => 'tanggal akhir',
+    ],
+];
