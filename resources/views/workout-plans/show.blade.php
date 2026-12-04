@@ -21,7 +21,12 @@
                     <tbody>
                     @foreach ($items as $item)
                         <tr>
-                            <td><a href="{{ route('exercises.show', $item->exercise) }}">{{ $item->exercise->name }}</a></td>
+                            <td>
+                                <a href="{{ route('exercises.show', $item->exercise) }}" class="flex items-center gap-3 font-medium text-white hover:text-emerald-300">
+                                    <x-exercise-thumb :exercise="$item->exercise" class="!h-10 !w-10" />
+                                    <span>{{ $item->exercise->name }}</span>
+                                </a>
+                            </td>
                             <td><span class="badge">{{ $item->exercise->muscle_group }}</span></td>
                             <td class="num">{{ $item->target_sets }} × {{ $item->target_reps }}</td>
                         </tr>

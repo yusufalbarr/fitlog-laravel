@@ -7,6 +7,44 @@ use Illuminate\Database\Seeder;
 
 class ExerciseSeeder extends Seeder
 {
+    /**
+     * Nama gerakan => nama folder gambar di dataset free-exercise-db (domain publik).
+     * Beberapa gerakan memakai varian terdekat (mis. Triceps Pushdown memakai grip terbalik).
+     * Jika sebuah gambar gagal dimuat, tampilan otomatis memakai ikon pengganti.
+     */
+    private const IMAGES = [
+        'Barbell Bench Press' => 'Barbell_Bench_Press_-_Medium_Grip',
+        'Incline Dumbbell Press' => 'Incline_Dumbbell_Press',
+        'Push-up' => 'Pushups',
+        'Cable Fly' => 'Cable_Crossover',
+        'Deadlift' => 'Barbell_Deadlift',
+        'Pull-up' => 'Pullups',
+        'Lat Pulldown' => 'Full_Range-Of-Motion_Lat_Pulldown',
+        'Barbell Row' => 'Bent_Over_Barbell_Row',
+        'Seated Cable Row' => 'Seated_Cable_Rows',
+        'Overhead Press' => 'Barbell_Shoulder_Press',
+        'Dumbbell Lateral Raise' => 'Side_Lateral_Raise',
+        'Face Pull' => 'Face_Pull',
+        'Barbell Curl' => 'Barbell_Curl',
+        'Hammer Curl' => 'Hammer_Curls',
+        'Triceps Pushdown' => 'Reverse_Grip_Triceps_Pushdown',
+        'Skull Crusher' => 'EZ-Bar_Skullcrusher',
+        'Dips' => 'Dips_-_Triceps_Version',
+        'Back Squat' => 'Barbell_Full_Squat',
+        'Front Squat' => 'Front_Barbell_Squat',
+        'Romanian Deadlift' => 'Romanian_Deadlift',
+        'Leg Press' => 'Leg_Press',
+        'Walking Lunge' => 'Bodyweight_Walking_Lunge',
+        'Leg Curl' => 'Lying_Leg_Curls',
+        'Standing Calf Raise' => 'Rocking_Standing_Calf_Raise',
+        'Hip Thrust' => 'Barbell_Hip_Thrust',
+        'Plank' => 'Plank',
+        'Hanging Leg Raise' => 'Hanging_Leg_Raise',
+        'Cable Crunch' => 'Cable_Crunch',
+        'Treadmill Run' => 'Running_Treadmill',
+        'Jump Rope' => 'Rope_Jumping',
+    ];
+
     public function run(): void
     {
         // [nama, kelompok otot, alat, instruksi singkat]
@@ -49,6 +87,7 @@ class ExerciseSeeder extends Seeder
                 [
                     'muscle_group' => $group,
                     'equipment' => $equipment,
+                    'image_folder' => self::IMAGES[$name] ?? null,
                     'instructions' => $instructions,
                 ]
             );
